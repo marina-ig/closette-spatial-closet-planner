@@ -2,7 +2,7 @@
 
 ## Links
 
-- [ ] Public repository URL — **not available yet; this project folder currently has no `.git` directory or configured remote.**
+- [ ] Public repository URL — **not available yet; the local `main` repository is committed, but no remote is configured because GitHub CLI authentication is invalid.**
 - [ ] Demo video share URL — **TODO after genuine recording and upload.**
 
 ## Submission materials
@@ -24,7 +24,8 @@
 
 - [x] `.gitignore` excludes Lens Studio caches, workspace state, editor/assistant local config, lock files, and `.pem` credentials.
 - [x] Local `spk_debug_key.pem` is excluded by `*.pem` and must never be committed.
-- [ ] Initialize or locate the intended Git repository, confirm its exact destination, and review the commit file list before any push.
+- [x] Local repository initialized on `main`; staged files were reviewed before commit and protected/generated paths were not included.
+- [ ] Re-authenticate GitHub CLI, confirm the exact destination, and publish without overwriting an existing repository.
 - [ ] Confirm the repository is public only when intentionally publishing it.
 
 ## Remaining manual actions
@@ -33,4 +34,4 @@
 2. Test live ASR, capture/Gemini recognition, closet-zone highlighting, hand interaction, persistence across relaunch, and presentation quality on physical Specs.
 3. Record the genuine 60–90 second demo using `Submission/DEMO_VIDEO_SCRIPT.md` and upload it to the chosen sharing service.
 4. Add the real demo video share URL to this checklist and the README.
-5. Initialize/connect the intended Git repository, review files and large assets, commit, push, make it public if desired, and add the real public repository URL here.
+5. Re-authenticate GitHub CLI, create/push the authorized public repository, and add the real public repository URL here.

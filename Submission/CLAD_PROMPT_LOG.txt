@@ -1,9 +1,120 @@
 CLOSETTE — CLAD PROMPT AND WORKFLOW LOG
 Generated: 2026-08-16
 
-This log distinguishes exact user text from condensed workflow summaries. It does not claim tests or hardware checks that did not occur.
+This log covers the complete workflow from the original SPECS Experience Builder prompt through expansion, testing, correction, verification, and publication. It distinguishes exact user text from condensed workflow summaries and does not claim tests or hardware checks that did not occur.
 
-1. EXACT USER PROMPT — wardrobe/outfit/planner expansion
+1. EXACT USER PROMPT — initial SPECS Experience Builder build
+
+“Using SPECS Experience Builder, build a complete SPECS 27 Lens in the currently open Lens Studio project.
+
+The experience is called ‘Closette.’ It is a hands-free spatial closet organizer and clothing cataloguer designed around the fact that users’ hands are already occupied holding, folding, and hanging clothes.
+
+Use the SPECS Experience Builder end-to-end and use all appropriate current CLAD agents, skills, Lens Studio packages, SPECS APIs, templates, Asset Library resources, and testing tools. Allow the Lens Studio router to choose the correct resources, but explicitly consider `/specs-project-init`, `/specs-asr`, `/specs-camera`, `/specs-ai-remote-service`, `/specs-world-query`, `/specs-build-ui`, `/lens-api`, persistent storage, `/verify-preview`, and LEAF/live-lens-tester where appropriate.
+
+Before building:
+
+1. Inspect the existing project.
+2. Confirm or configure it for SPECS 27.
+3. Install and configure required packages, including SPECS UI Kit and Spectacles Interaction Kit if needed.
+4. Use current SPECS 27 APIs and installed package documentation as the source of truth. Do not invent APIs or use legacy Spectacles 2024 approaches.
+5. Preserve unrelated existing project content.
+
+Core experience:
+
+1. The user sees a small world-space closet assistant anchored near their real closet.
+2. The user says ‘Add an item’ or ‘Catalog this.’
+3. The Lens gives a visible and audible three-second countdown while the user holds a garment in the center of view.
+4. Use the SPECS camera to capture the garment.
+5. Use the appropriate SPECS Remote Service Gateway multimodal AI service to analyze it and return structured clothing metadata:
+
+   * display name
+   * garment category
+   * primary and secondary colors
+   * pattern
+   * season tags
+   * optional style tags
+   * recognition confidence
+6. Display a floating catalog card containing the garment image and detected metadata.
+7. Read the result aloud and allow completely hands-free voice confirmation or correction. Example commands:
+
+   * ‘Save it.’
+   * ‘That’s a cardigan.’
+   * ‘Change the color to dark green.’
+   * ‘Mark it as winter.’
+   * ‘Cancel.’
+8. Let the user create a physical closet zone by looking toward a closet location and saying something like ‘Label this top shelf’ or ‘This is the left hanging rail.’ Use head direction, world query, and an appropriate spatial marker.
+9. Let the user assign the garment by saying ‘Store this on the top shelf.’
+10. Save the garment metadata, thumbnail, and closet-zone association using the simplest reliable supported persistent-storage method.
+11. Later, allow requests such as:
+
+* ‘Where is my black cardigan?’
+* ‘Show me my winter tops.’
+* ‘What is stored on the top shelf?’
+
+12. Display the matching catalog card and make the associated real-world closet marker glow or pulse. Give a short spoken response such as ‘Your black cardigan is on the top shelf.’
+
+Hands-free requirements:
+
+* The primary interface must use voice and head/gaze direction.
+* No hand gesture should be required to complete the main workflow.
+* Hand interaction may exist only as an optional accessibility fallback.
+* Provide clear listening, processing, success, failure, and low-confidence states.
+* Avoid accidental captures by requiring a deliberate voice command and countdown.
+
+Hackathon reliability:
+
+* Build the real camera and multimodal-analysis path.
+* Also provide a clearly separated demo fallback with at least three sample garments if remote AI, credentials, or device-only functionality is unavailable.
+* The fallback must still demonstrate cataloguing, voice confirmation, persistent storage, searching, and spatial location highlighting.
+* Keep services modular so the mock recognizer can be replaced by live recognition without rewriting the interface.
+* Add concise privacy messaging before camera or microphone access. Do not continuously record, and do not retain unrelated camera frames.
+
+Visual direction:
+
+Create a feminine editorial closet aesthetic rather than a generic pink dashboard. Use pearly blush, cream, muted rose, translucent frosted-glass panels, subtle gold details, ribbon-inspired tabs, rounded garment cards, and restrained sparkle feedback. It should feel elegant, cute, and fashion-oriented while maintaining excellent contrast and readability on transparent SPECS displays.
+
+Keep the interface spatially comfortable:
+
+* Place important UI at a readable distance and scale.
+* Avoid crowding the user’s central vision.
+* Keep animation subtle.
+* Limit unnecessary particles and expensive effects.
+* Use fonts and icons from Lens Studio’s supported font and icon resources.
+
+Implementation and verification:
+
+* Do not stop after creating a plan. Implement the working Lens.
+* Organize TypeScript into understandable modules for voice commands, garment recognition, catalog storage, closet zones, and UI state.
+* Compile-check every script.
+* Use `/verify-preview` after each major implementation phase.
+* Inspect runtime logs, not only compilation output.
+* Create and run a LEAF test for the reliable portions of the add-item, save-item, search-item, and highlight-location flow.
+* If a device-only feature cannot be executed in preview, implement it correctly, document the limitation, and verify the fallback path in preview.
+
+The build is complete when:
+
+* The project opens and runs without TypeScript compilation or runtime errors.
+* A user can catalog at least one garment from beginning to end without using their hands.
+* The garment appears as a saved catalog card with metadata and a closet location.
+* A spoken search retrieves that garment.
+* The correct spatial closet marker visibly highlights.
+* At least three demo garments are available for reliable judging.
+* The completed interaction has been verified in live preview.
+* You provide a concise summary of what was built, what was tested, and any device-only functionality that still needs physical SPECS verification.”
+
+2. CONDENSED WORKFLOW — initial SPECS Experience Builder implementation
+
+* Used SPECS Experience Builder as the end-to-end CLAD workflow for the initial Closette Lens.
+* Built the original hands-free garment-cataloguing workflow with ASR command routing, a three-second audiovisual countdown, SPECS camera capture, Gemini 2.5 Flash multimodal garment recognition, and Remote Service Gateway spoken responses.
+* Added voice corrections, closet-zone creation using head direction and World Query, garment-to-zone assignment, persistent metadata and thumbnail storage, search, and pulsing spatial location markers.
+* Created three persistent demo garments and a deterministic Preview fallback for device-only camera, microphone, AI, and physical-surface operations.
+* Built a frosted rose, pearl, cream, and gold UIKit assistant and catalog interface. Hand controls were optional accessibility and Preview fallbacks.
+* Added privacy messaging and distinct listening, capture, processing, review, low-confidence, success, and failure states.
+* Established the camera, ASR, recognition, storage, zone, search, marker, and fallback systems later preserved by the wardrobe, saved-outfit, and weekly-planner expansion.
+* CLAD’s initial completion report stated that TypeScript compilation, Preview runtime, visual inspection, marker pulsing, and the original deterministic LEAF scenarios completed successfully.
+* Live ASR, real garment capture, Gemini recognition using a physical camera, and physical-surface World Query placement still required physical Specs verification.
+
+3. EXACT USER PROMPT — wardrobe/outfit/planner expansion
 
 “Continue implementing the wardrobe, saved-outfit, and weekly-planner expansion from the current files. First inspect only the relevant files under Assets/Scripts/Closette using targeted PowerShell Get-Content -LiteralPath commands.
 
@@ -18,14 +129,14 @@ Reuse the existing UIKit/scene structure where possible.
 Do not run tests or compilation.
 Give me a checkpoint after 15 minutes if unfinished, and stop after 35 minutes so I can compile and test manually.”
 
-2. CONDENSED WORKFLOW — expansion implementation
+4. CONDENSED WORKFLOW — expansion implementation
 
-- Inspected only the relevant Closette TypeScript files with targeted PowerShell reads.
-- Preserved the `closette.catalog.v1` key, version-1 migration behavior, original three demo garments, and legacy intent routes.
-- Added seven imported demo-garment records, saved-outfit persistence, a Monday–Sunday plan, outfit/planner intent routing, and UIKit views/actions for wardrobe, current outfit, saved outfits, and planner.
-- Did not compile, run Preview, use asset graph, or run LEAF during that constrained implementation phase.
+* Inspected only the relevant Closette TypeScript files with targeted PowerShell reads.
+* Preserved the `closette.catalog.v1` key, version-1 migration behavior, original three demo garments, and legacy intent routes.
+* Added seven imported demo-garment records, saved-outfit persistence, a Monday–Sunday plan, outfit/planner intent routing, and UIKit views/actions for wardrobe, current outfit, saved outfits, and planner.
+* Did not compile, run Preview, use asset graph, or run LEAF during that constrained implementation phase.
 
-3. EXACT USER PROMPT EXCERPT — finalization and submission
+5. EXACT USER PROMPT EXCERPT — finalization and submission
 
 “Continue working directly in the current `[clad] organize` Lens Studio project.
 
@@ -47,74 +158,68 @@ Move it to another weekday.
 Clear that weekday.
 Delete ‘Pearl Monday.’”
 
-4. CHANGES CLAD HELPED COMPLETE DURING FINALIZATION
+6. CHANGES CLAD HELPED COMPLETE DURING FINALIZATION
 
-- Confirmed Lens Studio was open on the matching project and the authorization gate passed.
-- Compiled the existing TypeScript successfully before scene edits.
-- Located the seven exact imported PNG assets and wired all seven non-null texture references into the existing `ClosetteCatalogUI` scene component.
-- Saved the scene and read it back to verify each input UUID and filename.
-- Added a focused LEAF scenario for the wardrobe/outfit/planner path and registered it without removing the original scenarios.
-- Fixed a directly observed runtime issue: normalized voice input stored the outfit name as lowercase, so persisted outfit names are now title-cased.
-- Hardened `.gitignore` against Lens Studio caches, local editor/assistant state, lock files, and `.pem` signing/debug keys.
-- Prepared the submission description, prompt log, demo script, checklist, and README.
+* Confirmed Lens Studio was open on the matching project and the authorization gate passed.
+* Compiled the existing TypeScript successfully before scene edits.
+* Located the seven exact imported PNG assets and wired all seven non-null texture references into the existing `ClosetteCatalogUI` scene component.
+* Saved the scene and read it back to verify each input UUID and filename.
+* Added a focused LEAF scenario for the wardrobe/outfit/planner path and registered it without removing the original scenarios.
+* Fixed a directly observed runtime issue: normalized voice input stored the outfit name as lowercase, so persisted outfit names are now title-cased.
+* Hardened `.gitignore` against Lens Studio caches, local editor/assistant state, lock files, and `.pem` signing/debug keys.
+* Prepared the submission description, prompt log, demo script, checklist, and README.
 
-5. COMPILATION / PREVIEW / LEAF VERIFICATION THAT ACTUALLY OCCURRED
+7. COMPILATION / PREVIEW / LEAF VERIFICATION THAT ACTUALLY OCCURRED
 
-- TypeScript compile before scene wiring: PASSED.
-- TypeScript compile after adding the focused LEAF scenario: PASSED.
-- TypeScript compile after the outfit-name capitalization fix: PASSED.
-- Scene readback: PASSED for all seven imported texture fields, each with the matching FileTexture UUID/name.
-- Preview refresh: completed once. Fresh runtime logs reported 10 garments and 3 zones.
-- Deterministic LEAF run `closette-outfit-planner`: FAILED at the first saved-name assertion because the UI received `pearl monday` rather than `Pearl Monday`.
-- Before that assertion, the run successfully routed: reset demo, open wardrobe, all seven imported garment selections, add cream blouse, add black skirt, and save outfit. The scenario’s non-null thumbnail assertions did not fail.
-- The lowercase-name production issue was fixed and the project compiled cleanly afterward. In accordance with the request for one deterministic LEAF validation, the scenario was not run a second time. Therefore the later Tuesday/open/update/move/clear/delete assertions are authored but not claimed as passed.
-- Post-fix runtime startup: the Lens registered all four scenarios and loaded 10 garments with no later Closette runtime exception. Transient file-reimport warnings occurred during edits before successful compilation.
-- Real desktop ASR was not validated. No physical Specs run occurred.
+* TypeScript compile before scene wiring: PASSED.
+* TypeScript compile after adding the focused LEAF scenario: PASSED.
+* TypeScript compile after the outfit-name capitalization fix: PASSED.
+* Scene readback: PASSED for all seven imported texture fields, each with the matching FileTexture UUID/name.
+* Preview refresh: completed once. Fresh runtime logs reported 10 garments and 3 zones.
+* Deterministic LEAF run `closette-outfit-planner`: FAILED at the first saved-name assertion because the UI received `pearl monday` rather than `Pearl Monday`.
+* Before that assertion, the run successfully routed: reset demo, open wardrobe, all seven imported garment selections, add cream blouse, add black skirt, and save outfit. The scenario’s non-null thumbnail assertions did not fail.
+* The lowercase-name production issue was fixed and the project compiled cleanly afterward. In accordance with the request for one deterministic LEAF validation, the scenario was not run a second time. Therefore the later Tuesday/open/update/move/clear/delete assertions are authored but not claimed as passed.
+* Post-fix runtime startup: the Lens registered all four scenarios and loaded 10 garments with no later Closette runtime exception. Transient file-reimport warnings occurred during edits before successful compilation.
+* Real desktop ASR was not validated. No physical Specs run occurred.
 
-6. REQUIRES PHYSICAL SPECS VERIFICATION
+8. REQUIRES PHYSICAL SPECS VERIFICATION
 
-- Live ASR and spoken-command accuracy.
-- Camera capture and Gemini-assisted recognition with real garments.
-- Real-world closet-zone placement/highlighting.
-- Hand interaction reachability and comfort.
-- On-device persistent storage across a real Lens relaunch.
-- Final performance, readability, audio, and privacy-flow review.
+* Live ASR and spoken-command accuracy.
+* Camera capture and Gemini-assisted recognition with real garments.
+* Real-world closet-zone placement/highlighting.
+* Hand interaction reachability and comfort.
+* On-device persistent storage across a real Lens relaunch.
+* Final performance, readability, audio, and privacy-flow review.
 
-7. EXACT USER PROMPT EXCERPT — authorized post-fix verification and publication
+9. EXACT USER PROMPT EXCERPT — authorized post-fix verification and publication
 
 “This message explicitly supersedes the earlier one-LEAF-run limit. Perform one additional targeted post-fix verification, then prepare and publish the required public repository. Do not add features or redesign anything.”
 
 The request authorized one additional `closette-outfit-planner` run, creation of a local Git repository on `main`, a staged privacy review, a commit named `Complete Closette CLAD submission`, and publication of a public GitHub repository named `closette-spatial-closet-planner` if GitHub CLI authentication was available.
 
-8. ADDITIONAL POST-FIX VERIFICATION THAT ACTUALLY OCCURRED
+10. ADDITIONAL POST-FIX VERIFICATION THAT ACTUALLY OCCURRED
 
-- The additional deterministic LEAF run began with its existing Reset demo step.
-- Runtime loaded 11 garments and 3 zones because one user-added garment had persisted; preserving that garment is intended behavior.
-- The run stopped immediately after opening the wardrobe with: `FAILED: closette-outfit-planner - AssertionError: Expected: "true" - Received: "false"`.
-- The first failure was the test's hard-coded `10 TOTAL | 7 IMPORTED` badge assertion. The Lens correctly showed 11 total garments while retaining all 7 imported garments.
-- Only the test assertion was changed, from requiring the exact total to requiring `7 IMPORTED`. No production feature or storage behavior was changed.
-- TypeScript compilation after that small test correction: PASSED.
-- Per the instruction for a failed additional run, LEAF was not run a third time. Saving, Tuesday planning, reopening, updating, moving, clearing, deleting, and persistence readback therefore remain not fully verified by a passing end-to-end scenario.
+* The additional deterministic LEAF run began with its existing Reset demo step.
+* Runtime loaded 11 garments and 3 zones because one user-added garment had persisted; preserving that garment is intended behavior.
+* The run stopped immediately after opening the wardrobe with: `FAILED: closette-outfit-planner - AssertionError: Expected: "true" - Received: "false"`.
+* The first failure was the test’s hard-coded `10 TOTAL | 7 IMPORTED` badge assertion. The Lens correctly showed 11 total garments while retaining all 7 imported garments.
+* Only the test assertion was changed, from requiring the exact total to requiring `7 IMPORTED`. No production feature or storage behavior was changed.
+* TypeScript compilation after that small test correction: PASSED.
+* Per the instruction for a failed additional run, LEAF was not run a third time. Saving, Tuesday planning, reopening, updating, moving, clearing, deleting, and persistence readback therefore remained not fully verified by a passing end-to-end scenario at this stage.
 
-9. REPOSITORY PREPARATION THAT ACTUALLY OCCURRED
+11. REPOSITORY PREPARATION THAT ACTUALLY OCCURRED
 
-- Initialized this exact project directory as a Git repository with `main` as the default branch.
-- Confirmed `spk_debug_key.pem`, caches, workspaces, editor/assistant settings, locks, temporary files, and generated support files were ignored and not staged.
-- Audited the staged manifest for credential signatures, local absolute paths, and unexpected large files. No credential or absolute-path marker was found; the largest staged file was approximately 1.93 MB.
-- Created the required commit `Complete Closette CLAD submission`, followed by a small commit for Lens Studio's generated `.gitattributes` and managed `.gitignore` metadata.
-- GitHub CLI was installed, but its active credential was invalid. No remote was added and nothing was pushed or published. A real public repository URL therefore did not yet exist at the time of this log update.
+* Initialized this exact project directory as a Git repository with `main` as the default branch.
+* Confirmed `spk_debug_key.pem`, caches, workspaces, editor/assistant settings, locks, temporary files, and generated support files were ignored and not staged.
+* Audited the staged manifest for credential signatures, local absolute paths, and unexpected large files. No credential or absolute-path marker was found; the largest staged file was approximately 1.93 MB.
+* Created the required commit `Complete Closette CLAD submission`, followed by a small commit for Lens Studio’s generated `.gitattributes` and managed `.gitignore` metadata.
+* GitHub CLI was installed, but its active credential was invalid. No remote was added and nothing was pushed or published. A real public repository URL therefore did not yet exist at the time of this log update.
 
-10. FINAL POST-FIX VERIFICATION
+12. FINAL POST-FIX VERIFICATION
 
 After GitHub authentication was refreshed, the user explicitly requested one final `closette-outfit-planner` verification before publication.
 
-- LEAF Preview scenario `closette-outfit-planner`: PASSED.
-- The scenario began with Reset demo and validated the complete deterministic path: wardrobe opening; all seven imported thumbnails; adding cream blouse and black skirt; saving `Pearl Monday`; assigning it to Tuesday; opening Tuesday's outfit; reopening the saved outfit; adding the rose pearl mini bag and saving the update; fresh storage-object persistence readback; moving Tuesday to Wednesday; clearing Wednesday; deleting `Pearl Monday`; and final persistence/cleanup readback.
-- This was deterministic Preview intent injection. It did not validate real desktop or on-device ASR.
+* LEAF Preview scenario `closette-outfit-planner`: PASSED.
+* The scenario began with Reset demo and validated the complete deterministic path: wardrobe opening; all seven imported thumbnails; adding cream blouse and black skirt; saving `Pearl Monday`; assigning it to Tuesday; opening Tuesday’s outfit; reopening the saved outfit; adding the rose pearl mini bag and saving the update; fresh storage-object persistence readback; moving Tuesday to Wednesday; clearing Wednesday; deleting `Pearl Monday`; and final persistence/cleanup readback.
+* This was deterministic Preview intent injection. It did not validate real desktop or on-device ASR.
 
-11. PUBLIC REPOSITORY PUBLICATION
-
-- GitHub CLI authentication was confirmed for `marina-ig`.
-- The previously reviewed local `main` history was pushed to the newly created public repository at `https://github.com/marina-ig/closette-spatial-closet-planner`.
-- GitHub reported the repository visibility as PUBLIC and the default branch as `main`.
-- No demo video was recorded or uploaded, and no demo-video URL is claimed.

@@ -111,3 +111,10 @@ After GitHub authentication was refreshed, the user explicitly requested one fin
 - LEAF Preview scenario `closette-outfit-planner`: PASSED.
 - The scenario began with Reset demo and validated the complete deterministic path: wardrobe opening; all seven imported thumbnails; adding cream blouse and black skirt; saving `Pearl Monday`; assigning it to Tuesday; opening Tuesday's outfit; reopening the saved outfit; adding the rose pearl mini bag and saving the update; fresh storage-object persistence readback; moving Tuesday to Wednesday; clearing Wednesday; deleting `Pearl Monday`; and final persistence/cleanup readback.
 - This was deterministic Preview intent injection. It did not validate real desktop or on-device ASR.
+
+11. PUBLIC REPOSITORY PUBLICATION
+
+- GitHub CLI authentication was confirmed for `marina-ig`.
+- The previously reviewed local `main` history was pushed to the newly created public repository at `https://github.com/marina-ig/closette-spatial-closet-planner`.
+- GitHub reported the repository visibility as PUBLIC and the default branch as `main`.
+- No demo video was recorded or uploaded, and no demo-video URL is claimed.

@@ -2,7 +2,7 @@
 
 ## Links
 
-- [ ] Public repository URL — **not available yet; the local `main` repository is committed, but no remote is configured because GitHub CLI authentication is invalid.**
+- [x] Public repository URL — **https://github.com/marina-ig/closette-spatial-closet-planner**
 - [ ] Demo video share URL — **TODO after genuine recording and upload.**
 
 ## Submission materials
@@ -26,12 +26,11 @@
 - [x] Local `spk_debug_key.pem` is excluded by `*.pem` and must never be committed.
 - [x] Local repository initialized on `main`; staged files were reviewed before commit and protected/generated paths were not included.
 - [x] GitHub CLI re-authenticated as `marina-ig`.
-- [ ] Confirm the exact destination and publish without overwriting an existing repository.
-- [ ] Confirm the repository is public only when intentionally publishing it.
+- [x] Published to the exact authorized destination without overwriting an existing repository: `marina-ig/closette-spatial-closet-planner`.
+- [x] GitHub reports the repository visibility as **PUBLIC** and the default branch as `main`.
 
 ## Remaining manual actions
 
 1. Test live ASR, capture/Gemini recognition, closet-zone highlighting, hand interaction, persistence across relaunch, and presentation quality on physical Specs.
 2. Record the genuine 60–90 second demo using `Submission/DEMO_VIDEO_SCRIPT.md` and upload it to the chosen sharing service.
 3. Add the real demo video share URL to this checklist and the README.
-4. Create/push the authorized public repository and add the real public repository URL here.

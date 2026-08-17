@@ -103,3 +103,11 @@ The request authorized one additional `closette-outfit-planner` run, creation of
 - Audited the staged manifest for credential signatures, local absolute paths, and unexpected large files. No credential or absolute-path marker was found; the largest staged file was approximately 1.93 MB.
 - Created the required commit `Complete Closette CLAD submission`, followed by a small commit for Lens Studio's generated `.gitattributes` and managed `.gitignore` metadata.
 - GitHub CLI was installed, but its active credential was invalid. No remote was added and nothing was pushed or published. A real public repository URL therefore did not yet exist at the time of this log update.
+
+10. FINAL POST-FIX VERIFICATION
+
+After GitHub authentication was refreshed, the user explicitly requested one final `closette-outfit-planner` verification before publication.
+
+- LEAF Preview scenario `closette-outfit-planner`: PASSED.
+- The scenario began with Reset demo and validated the complete deterministic path: wardrobe opening; all seven imported thumbnails; adding cream blouse and black skirt; saving `Pearl Monday`; assigning it to Tuesday; opening Tuesday's outfit; reopening the saved outfit; adding the rose pearl mini bag and saving the update; fresh storage-object persistence readback; moving Tuesday to Wednesday; clearing Wednesday; deleting `Pearl Monday`; and final persistence/cleanup readback.
+- This was deterministic Preview intent injection. It did not validate real desktop or on-device ASR.

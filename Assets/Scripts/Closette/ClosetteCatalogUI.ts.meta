@@ -1,0 +1,79 @@
+- !<AssetImportMetadata/e79d3687-4bbf-4a0c-b292-355f54cf29a3>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 2461caaf-3219-4c20-93c3-66ff44f488a6
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 2461caaf-3219-4c20-93c3-66ff44f488a6
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 0eb18ce2-117f-4b91-857f-ab7a68b9615d
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/0eb18ce2-117f-4b91-857f-ab7a68b9615d>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  ComponentUid: b365a00d-ee50-49ff-a9e9-886ba02da145
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    blackCardigan: false
+    blackMaryJanes: false
+    blackMidiSkirt: false
+    creamBlouse: false
+    creamLoafers: false
+    creamTrousers: false
+    font: false
+    imageMaterial: false
+    lightWashJeans: false
+    roseCoat: false
+    rosePearlMiniBag: false
+    softPinkDress: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - font: !<reference.Font> 00000000-0000-0000-0000-000000000000
+      imageMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      blackCardigan: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      creamBlouse: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      roseCoat: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      blackMidiSkirt: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      lightWashJeans: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      creamTrousers: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      blackMaryJanes: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      creamLoafers: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      softPinkDress: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      rosePearlMiniBag: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input Asset.Font font
+    - // @input Asset.Material imageMaterial
+    - // @input Asset.Texture blackCardigan
+    - // @input Asset.Texture creamBlouse
+    - // @input Asset.Texture roseCoat
+    - // @input Asset.Texture blackMidiSkirt
+    - // @input Asset.Texture lightWashJeans
+    - // @input Asset.Texture creamTrousers
+    - // @input Asset.Texture blackMaryJanes
+    - // @input Asset.Texture creamLoafers
+    - // @input Asset.Texture softPinkDress
+    - // @input Asset.Texture rosePearlMiniBag

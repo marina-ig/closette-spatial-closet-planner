@@ -1,0 +1,70 @@
+- !<AssetImportMetadata/9d5375fb-11ff-4b13-8c9e-30196541682f>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 8d888312-792f-41fd-8362-8948fb86cd2c
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 8d888312-792f-41fd-8362-8948fb86cd2c
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 3959bc2c-b8f5-4311-b465-fb9549b7dabf
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/3959bc2c-b8f5-4311-b465-fb9549b7dabf>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  ComponentUid: 1fab41e9-5e93-4e8b-ad24-fc0de388fdf0
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    assistantUI: false
+    cameraObject: false
+    captureSound: false
+    catalogUI: false
+    countdownTick: false
+    enableLiveRecognition: false
+    errorSound: false
+    successSound: false
+    zoneHighlight: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - assistantUI: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      catalogUI: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
+      cameraObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      zoneHighlight: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      countdownTick: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      captureSound: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      successSound: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      errorSound: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      enableLiveRecognition: true
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input AssignableType_1 assistantUI
+    - // @input AssignableType_2 catalogUI
+    - // @input SceneObject cameraObject
+    - // @input SceneObject zoneHighlight
+    - // @input Asset.AudioTrackAsset countdownTick
+    - // @input Asset.AudioTrackAsset captureSound
+    - // @input Asset.AudioTrackAsset successSound
+    - // @input Asset.AudioTrackAsset errorSound
+    - // @input bool enableLiveRecognition = true

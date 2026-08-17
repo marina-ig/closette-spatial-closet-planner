@@ -1,0 +1,35 @@
+- !<AssetImportMetadata/ef4d87d4-c366-444e-b8b0-d93c40d739e6>
+  ImportedAssetIds:
+    0efad73a-b4c3-46d4-92eb-48c09357491b: !<reference> feea286f-ca35-4131-991d-ee635738b1b7
+    c2f44a43-590d-4b4b-bb3c-5ab87b69220b: !<reference> 5c143054-1f36-4b59-9525-a6de03c6423b
+    08d9c8a5-ade9-4ead-baa5-a67607fcb42e: !<reference> b43ed535-9a47-4d88-8193-c77f9071588f
+    45dbf586-4bdb-4fcf-95cd-030cad9f5d25: !<reference> b497737b-614b-419c-a4df-b46450d99135
+    5467b549-734d-40f4-ad20-2b6a8b231b62: !<reference> d08e3be4-f1f3-48ba-8ad4-c0cb5eb634d7
+    6dc1c3d5-5573-4eeb-94dc-a4f196ca7141: !<reference> 4718bf53-0815-4328-94ec-d584786e450c
+    7d8efcce-41c4-416a-b551-4022152efc88: !<reference> 8e6dbd9c-8bc8-4e84-ba2a-baf242ac0393
+    48ffa37b-0632-4475-ab95-268a6870ab18: !<reference> 24a06b8a-9370-4964-a99b-db3a36ce3880
+    27370fae-f24f-4a0a-ad99-05566dd71a3f: !<reference> 9d5080ee-e804-4f52-8720-7a65360e3ef8
+    16fd837e-286c-4b57-937e-dc060280cf51: !<reference> caf98379-ef1a-4ccf-9ee8-7d450c65efdb
+    2982a47f-91aa-461f-9847-2e329d5f7a07: !<reference> 6075d667-baeb-4551-96b7-a1624cc0a574
+    b8e0c364-d5f3-440d-a556-f79e69963cb0: !<reference> 034016a2-2691-4d62-b072-e387394ee057
+    97cde632-5391-4f1b-90ea-703b5c49a738: !<reference> afe6d193-52f0-4f1a-a907-93cc16115ab1
+    568f47f3-6dd5-46ba-bb10-a01796057cfb: !<reference> 366faa41-cbda-4334-a8fa-086ca68e18ee
+    926d649f-fff6-4fd8-807c-158e460bb845: !<reference> 121b2047-4696-4cb0-bee2-34ba74e6a365
+    a0ed64b6-f8c8-473c-9a52-c3e702c6e52d: !<reference> 2f08d58d-8805-464d-9ff1-de468da23787
+    92e68ba7-a5f7-4be1-bdcf-bd19457aec01: !<reference> f16db4ac-50e1-4043-97e9-808bf38b40c1
+    638734e2-667d-491d-9738-bf82f52d11e3: !<reference> 812665f7-c5ad-4733-864f-01f275b40e0a
+    bcbc4a73-e526-4294-9cef-60563be6208f: !<reference> e2e95557-6e56-477e-a7e9-30d113940122
+    17bafaab-a20b-4478-8605-44a9bd8f7f6d: !<reference> 3225718d-2ff2-4159-b550-0d58203f50cb
+  ImporterName: NativePackageImporter
+  PrimaryAsset: !<reference> b497737b-614b-419c-a4df-b46450d99135
+  PackageType: PackedNativePackageRoot
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
